@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Айлана — веб-дизайнер | Портфолио</title>
+  <meta name="description" content="Портфолио веб-дизайнера: лучшие работы, навыки, контакты.">
+  <meta property="og:title" content="Айлана — веб-дизайнер | Портфолио">
+  <meta property="og:description" content="Портфолио веб-дизайнера Айланы: лучшие работы, навыки, контакты.">
+  <meta property="og:type" content="website">
+  <link rel="apple-touch-icon" sizes="57x57" href="images/apple-icon-57x57.png">
+  <link rel="apple-touch-icon" sizes="60x60" href="images/apple-icon-60x60.png">
+  <link rel="apple-touch-icon" sizes="72x72" href="images/apple-icon-72x72.png">
+  <link rel="apple-touch-icon" sizes="76x76" href="images/apple-icon-76x76.png">
+  <link rel="apple-touch-icon" sizes="114x114" href="images/apple-icon-114x114.png">
+  <link rel="apple-touch-icon" sizes="120x120" href="images/apple-icon-120x120.png">
+  <link rel="apple-touch-icon" sizes="144x144" href="images/apple-icon-144x144.png">
+  <link rel="apple-touch-icon" sizes="152x152" href="images/apple-icon-152x152.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-icon-180x180.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="images/android-icon-192x192.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="images/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+  <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+  <link rel="manifest" href="images/manifest.json">
+  <meta name="msapplication-TileColor" content="#ffffff">
+  <meta name="msapplication-TileImage" content="images/ms-icon-144x144.png">
+  <meta name="msapplication-config" content="images/browserconfig.xml">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <a class="header__logo" href="#top" aria-label="В начало страницы">
+      <img src="images/logo.svg" alt="Логотип Айланы" width="32" height="32">
+    </a>
+    <nav class="header__nav" aria-label="Основная навигация">
+      <ul class="header__list">
+        <li><a class="header__link" href="#about">Обо мне</a></li>
+        <li><a class="header__link" href="#works">Лучшие работы</a></li>
+        <li><a class="header__link" href="#contacts">Контакты</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__frame">
+        <img class="hero__designer" src="images/hero-designer.svg" alt="Designer">
+        <h1 class="hero__title" id="hero-title">Portfolio</h1>
+        <span class="hero__tag">web</span>
+      </div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="about__head">
+        <h2 class="section-title" id="about-title">Обо мне</h2>
+      </div>
+      <div class="about__content">
+        <div class="about__text">
+          <p>Всем привет! Меня зовут Айлана и я дизайнер. Учусь в РГПУ им. Герцена с 2024 года. Родилась в Калмыкии, но теперь живу в Санкт-Петербурге.</p>
+          <p>На этом сайте-портфолио вы можете посмотреть мои работы, сделанные за 1 и 2 курсы моего обучения.</p>
+          <ul class="skills" aria-label="Навыки">
+            <li class="skill" style="--level: 90%">
+              <span class="skill__bar" aria-hidden="true"><span class="skill__fill"></span></span>
+              <span class="skill__name">Procreate</span>
+            </li>
+            <li class="skill" style="--level: 75%">
+              <span class="skill__bar" aria-hidden="true"><span class="skill__fill"></span></span>
+              <span class="skill__name">Figma</span>
+            </li>
+            <li class="skill" style="--level: 45%">
+              <span class="skill__bar" aria-hidden="true"><span class="skill__fill"></span></span>
+              <span class="skill__name">Adobe Illustrator</span>
+            </li>
+          </ul>
+        </div>
+        <figure class="about__photo-wrap">
+          <span class="about__label about__label--top">It's me!</span>
+          <img class="about__photo" src="images/avatar.webp" alt="Фотография Айланы">
+          <span class="about__label about__label--bottom">It's me!</span>
+        </figure>
+      </div>
+    </section>
+
+    <section class="works" id="works" aria-labelledby="works-title">
+      <div class="works__head">
+        <h2 class="section-title" id="works-title">Лучшие работы</h2>
+      </div>
+      <div class="works__line" aria-hidden="true"></div>
+      <div class="slider">
+        <ul class="slider__track">
+          <li class="work-card" data-modal="work-1">
+            <img src="images/works/bat.webp" alt="Летучая мышь — шрифтовая композиция">
+            <h3 class="work-card__title">Летучая мышь</h3>
+            <p class="work-card__meta">Типографика, 2 курс</p>
+          </li>
+          <li class="work-card" data-modal="work-2">
+            <img src="images/works/poster.webp" alt="Плакат с цитатой">
+            <h3 class="work-card__title">Плакат с цитатой</h3>
+            <p class="work-card__meta">Типографика, 2 курс</p>
+          </li>
+          <li class="work-card" data-modal="work-3">
+            <img src="images/works/dynamics.webp" alt="Итоговая динамика">
+            <h3 class="work-card__title">Итоговая динамика</h3>
+            <p class="work-card__meta">Основы композиции, 1 курс</p>
+          </li>
+          <li class="work-card" data-modal="work-4">
+            <img src="images/works/vyaz.webp" alt="Русская вязь">
+            <h3 class="work-card__title">Русская вязь</h3>
+            <p class="work-card__meta">Типографика, 2 курс</p>
+          </li>
+          <li class="work-card" data-modal="work-5">
+            <img src="images/works/book-cover.webp" alt="Обложка книги">
+            <h3 class="work-card__title">Обложка книги</h3>
+            <p class="work-card__meta">Типографика, 2 курс</p>
+          </li>
+          <li class="work-card" data-modal="work-6">
+            <img src="images/works/alphabet.webp" alt="Алфавит Tilde">
+            <h3 class="work-card__title">Алфавит</h3>
+            <p class="work-card__meta">Типографика, 2 курс</p>
+          </li>
+        </ul>
+      </div>
+      <div class="works__line" aria-hidden="true"></div>
+    </section>
+
+    <section class="contacts" id="contacts" aria-labelledby="contacts-title">
+      <div class="contacts__head">
+        <h2 class="section-title" id="contacts-title">Контакты</h2>
+      </div>
+      <div class="contacts__grid">
+        <div class="contacts__socials">
+          <p>Мои соцсети:</p>
+          <ul class="socials">
+            <li><a href="https://vk.com/" target="_blank" rel="noopener" aria-label="ВКонтакте"><img src="images/icon-vk.svg" alt=""></a></li>
+            <li><a href="https://t.me/" target="_blank" rel="noopener" aria-label="Telegram"><img src="images/icon-tg.svg" alt=""></a></li>
+            <li><a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><img src="images/icon-ig.svg" alt=""></a></li>
+          </ul>
+        </div>
+        <form class="contact-form" novalidate>
+          <label class="contact-form__label" for="message">Написать на почту:</label>
+          <textarea class="contact-form__field" id="message" name="message" placeholder="Напишите..." required></textarea>
+          <p class="contact-form__error" aria-live="polite"></p>
+          <button class="contact-form__submit" type="submit">Отправить</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="footer__logo" href="#top" aria-label="В начало страницы">
+      <img src="images/logo-white.svg" alt="Логотип" width="32" height="32">
+    </a>
+    <nav class="footer__nav" aria-label="Навигация в подвале">
+      <ul class="footer__list">
+        <li><a href="#top">Главная</a></li>
+        <li><a href="#about">Обо мне</a></li>
+        <li><a href="#works">Лучшие работы</a></li>
+        <li><a href="#contacts">Контакты</a></li>
+      </ul>
+    </nav>
+    <p class="footer__copy">© 2026 Шинкасик</p>
+  </footer>
+
+  <div class="modal" id="work-modal" hidden>
+    <div class="modal__overlay" data-close></div>
+    <div class="modal__content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal__close" type="button" aria-label="Закрыть" data-close>×</button>
+      <img class="modal__img" src="" alt="">
+      <div class="modal__text">
+        <h3 id="modal-title"></h3>
+        <p class="modal__desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="confirm-modal" id="confirm-modal" hidden>
+    <div class="confirm-modal__overlay"></div>
+    <div class="confirm-modal__content" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+      <button class="confirm-modal__close" type="button" aria-label="Закрыть">×</button>
+      <h3 class="confirm-modal__title" id="confirm-title">Отправить письмо?</h3>
+      <p class="confirm-modal__text">Вы уверены, что хотите отправить данное сообщение на почту?</p>
+      <div class="confirm-modal__actions">
+        <button class="confirm-modal__btn confirm-modal__btn--send" type="button">Отправить</button>
+        <button class="confirm-modal__btn confirm-modal__btn--cancel" type="button">Не отправлять</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>Сообщение отправлено!</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="js/main.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "name": "portfolio-ailana",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build/build.mjs",
+    "watch": "node build/watch.mjs"
+  },
+  "devDependencies": {
+    "chokidar": "^3.6.0",
+    "clean-css": "^5.3.3",
+    "esbuild": "^0.23.1",
+    "fs-extra": "^11.4.1",
+    "html-minifier-terser": "^7.2.0",
+    "sharp": "^0.33.5"
+  },
+  "description": "",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
