@@ -1,0 +1,5 @@
+:root{--color-bg:#fbf3e4;--color-text:#2e2a4f;--color-purple:#8f84c9;--color-purple-light:#a79edb;--color-green:#b5c4a1;--color-card:#e5dfea;--color-white:#ffffff;--color-olive:#6f7548;--color-itsme-top:#7c8448;--color-itsme-bottom:#39325d;--font-body:'Century Gothic','Century Gothic Pro',sans-serif;--font-display:'Kyiv Type Titling',Georgia,serif;--font-hero:'Berkshire Swash',cursive;--fs-body:20px;--fs-nav:18px;--fs-card-title:24px;--fs-section-title:45px;--fs-itsme:35px;--fs-tag:30px;--fs-submit:24px;--fs-portfolio:150px;--space-section:clamp(4rem, 10vw, 8rem);--container-width:1440px;--radius-card:20px;--radius-pill:50px;--transition:0.3s ease;--dash:repeating-linear-gradient(
+    90deg,
+    var(--color-purple-light) 0 22px,
+    transparent 22px 40px
+  )}

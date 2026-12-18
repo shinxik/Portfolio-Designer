@@ -1,0 +1,1 @@
+function t(){document.querySelectorAll(".skill").forEach(e=>{const l=e.querySelector(".skill__bar");l&&l.addEventListener("mouseenter",()=>{e.classList.toggle("is-filled")})})}export{t as initSkills};

@@ -1,0 +1,1 @@
+function o(){const e=document.querySelector(".slider__track"),t=document.querySelector(".slider__btn--prev"),r=document.querySelector(".slider__btn--next");if(!e||!t||!r)return;const c=()=>e.clientWidth*.8;t.addEventListener("click",()=>{e.scrollBy({left:-c(),behavior:"smooth"})}),r.addEventListener("click",()=>{e.scrollBy({left:c(),behavior:"smooth"})})}export{o as initSlider};

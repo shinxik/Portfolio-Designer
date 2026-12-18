@@ -1,0 +1,394 @@
+[
+  {
+    "file": ".editorconfig",
+    "before": 194,
+    "after": 0,
+    "saved": 194,
+    "percent": 100
+  },
+  {
+    "file": "css/fonts.css",
+    "before": 761,
+    "after": 633,
+    "saved": 128,
+    "percent": 16.82
+  },
+  {
+    "file": "css/reset.css",
+    "before": 450,
+    "after": 313,
+    "saved": 137,
+    "percent": 30.44
+  },
+  {
+    "file": "css/styles.css",
+    "before": 10189,
+    "after": 7874,
+    "saved": 2315,
+    "percent": 22.72
+  },
+  {
+    "file": "css/variables.css",
+    "before": 925,
+    "after": 773,
+    "saved": 152,
+    "percent": 16.43
+  },
+  {
+    "file": "fonts/BerkshireSwash-Regular.woff2",
+    "before": 23384,
+    "after": 0,
+    "saved": 23384,
+    "percent": 100
+  },
+  {
+    "file": "fonts/centurygothic (1).woff2",
+    "before": 67728,
+    "after": 0,
+    "saved": 67728,
+    "percent": 100
+  },
+  {
+    "file": "fonts/centurygothic_bold (1).woff2",
+    "before": 61488,
+    "after": 0,
+    "saved": 61488,
+    "percent": 100
+  },
+  {
+    "file": "fonts/kyivtype-titling-heavy.woff2",
+    "before": 41804,
+    "after": 0,
+    "saved": 41804,
+    "percent": 100
+  },
+  {
+    "file": "images/android-icon-144x144.png",
+    "before": 30357,
+    "after": 0,
+    "saved": 30357,
+    "percent": 100
+  },
+  {
+    "file": "images/android-icon-192x192.png",
+    "before": 51599,
+    "after": 0,
+    "saved": 51599,
+    "percent": 100
+  },
+  {
+    "file": "images/android-icon-36x36.png",
+    "before": 2814,
+    "after": 0,
+    "saved": 2814,
+    "percent": 100
+  },
+  {
+    "file": "images/android-icon-48x48.png",
+    "before": 4521,
+    "after": 0,
+    "saved": 4521,
+    "percent": 100
+  },
+  {
+    "file": "images/android-icon-72x72.png",
+    "before": 8917,
+    "after": 0,
+    "saved": 8917,
+    "percent": 100
+  },
+  {
+    "file": "images/android-icon-96x96.png",
+    "before": 14719,
+    "after": 0,
+    "saved": 14719,
+    "percent": 100
+  },
+  {
+    "file": "images/apple-icon-114x114.png",
+    "before": 19986,
+    "after": 0,
+    "saved": 19986,
+    "percent": 100
+  },
+  {
+    "file": "images/apple-icon-120x120.png",
+    "before": 21895,
+    "after": 0,
+    "saved": 21895,
+    "percent": 100
+  },
+  {
+    "file": "images/apple-icon-144x144.png",
+    "before": 30357,
+    "after": 0,
+    "saved": 30357,
+    "percent": 100
+  },
+  {
+    "file": "images/apple-icon-152x152.png",
+    "before": 33360,
+    "after": 0,
+    "saved": 33360,
+    "percent": 100
+  },
+  {
+    "file": "images/apple-icon-180x180.png",
+    "before": 45665,
+    "after": 0,
+    "saved": 45665,
+    "percent": 100
+  },
+  {
+    "file": "images/apple-icon-57x57.png",
+    "before": 6042,
+    "after": 0,
+    "saved": 6042,
+    "percent": 100
+  },
+  {
+    "file": "images/apple-icon-60x60.png",
+    "before": 6642,
+    "after": 0,
+    "saved": 6642,
+    "percent": 100
+  },
+  {
+    "file": "images/apple-icon-72x72.png",
+    "before": 8917,
+    "after": 0,
+    "saved": 8917,
+    "percent": 100
+  },
+  {
+    "file": "images/apple-icon-76x76.png",
+    "before": 9877,
+    "after": 0,
+    "saved": 9877,
+    "percent": 100
+  },
+  {
+    "file": "images/apple-icon-precomposed.png",
+    "before": 51599,
+    "after": 0,
+    "saved": 51599,
+    "percent": 100
+  },
+  {
+    "file": "images/apple-icon.png",
+    "before": 51599,
+    "after": 0,
+    "saved": 51599,
+    "percent": 100
+  },
+  {
+    "file": "images/avatar.webp",
+    "before": 426144,
+    "after": 76950,
+    "saved": 349194,
+    "percent": 81.94
+  },
+  {
+    "file": "images/browserconfig.xml",
+    "before": 327,
+    "after": 327,
+    "saved": 0,
+    "percent": 0
+  },
+  {
+    "file": "images/favicon-16x16.png",
+    "before": 768,
+    "after": 0,
+    "saved": 768,
+    "percent": 100
+  },
+  {
+    "file": "images/favicon-32x32.png",
+    "before": 2340,
+    "after": 0,
+    "saved": 2340,
+    "percent": 100
+  },
+  {
+    "file": "images/favicon-96x96.png",
+    "before": 14719,
+    "after": 0,
+    "saved": 14719,
+    "percent": 100
+  },
+  {
+    "file": "images/favicon.ico",
+    "before": 7683,
+    "after": 7683,
+    "saved": 0,
+    "percent": 0
+  },
+  {
+    "file": "images/hero-designer.svg",
+    "before": 339478,
+    "after": 339478,
+    "saved": 0,
+    "percent": 0
+  },
+  {
+    "file": "images/icon-ig.svg",
+    "before": 5143,
+    "after": 5143,
+    "saved": 0,
+    "percent": 0
+  },
+  {
+    "file": "images/icon-tg.svg",
+    "before": 7235,
+    "after": 7235,
+    "saved": 0,
+    "percent": 0
+  },
+  {
+    "file": "images/icon-vk.svg",
+    "before": 4677,
+    "after": 4677,
+    "saved": 0,
+    "percent": 0
+  },
+  {
+    "file": "images/logo-white.svg",
+    "before": 23565,
+    "after": 23565,
+    "saved": 0,
+    "percent": 0
+  },
+  {
+    "file": "images/logo.svg",
+    "before": 23612,
+    "after": 23612,
+    "saved": 0,
+    "percent": 0
+  },
+  {
+    "file": "images/manifest.json",
+    "before": 918,
+    "after": 918,
+    "saved": 0,
+    "percent": 0
+  },
+  {
+    "file": "images/ms-icon-144x144.png",
+    "before": 30357,
+    "after": 0,
+    "saved": 30357,
+    "percent": 100
+  },
+  {
+    "file": "images/ms-icon-150x150.png",
+    "before": 32786,
+    "after": 0,
+    "saved": 32786,
+    "percent": 100
+  },
+  {
+    "file": "images/ms-icon-310x310.png",
+    "before": 120557,
+    "after": 0,
+    "saved": 120557,
+    "percent": 100
+  },
+  {
+    "file": "images/ms-icon-70x70.png",
+    "before": 8422,
+    "after": 0,
+    "saved": 8422,
+    "percent": 100
+  },
+  {
+    "file": "images/works/alphabet.webp",
+    "before": 40460,
+    "after": 15428,
+    "saved": 25032,
+    "percent": 61.87
+  },
+  {
+    "file": "images/works/bat.webp",
+    "before": 31078,
+    "after": 13412,
+    "saved": 17666,
+    "percent": 56.84
+  },
+  {
+    "file": "images/works/book-cover.webp",
+    "before": 62614,
+    "after": 29382,
+    "saved": 33232,
+    "percent": 53.07
+  },
+  {
+    "file": "images/works/dynamics.webp",
+    "before": 60604,
+    "after": 21104,
+    "saved": 39500,
+    "percent": 65.18
+  },
+  {
+    "file": "images/works/poster.webp",
+    "before": 25954,
+    "after": 10266,
+    "saved": 15688,
+    "percent": 60.45
+  },
+  {
+    "file": "images/works/vyaz.webp",
+    "before": 11518,
+    "after": 6646,
+    "saved": 4872,
+    "percent": 42.3
+  },
+  {
+    "file": "index.html",
+    "before": 10786,
+    "after": 9487,
+    "saved": 1299,
+    "percent": 12.04
+  },
+  {
+    "file": "js/form.js",
+    "before": 1840,
+    "after": 1257,
+    "saved": 583,
+    "percent": 31.68
+  },
+  {
+    "file": "js/main.js",
+    "before": 308,
+    "after": 227,
+    "saved": 81,
+    "percent": 26.3
+  },
+  {
+    "file": "js/modal.js",
+    "before": 2272,
+    "after": 2945,
+    "saved": -673,
+    "percent": -29.62
+  },
+  {
+    "file": "js/skills.js",
+    "before": 324,
+    "after": 201,
+    "saved": 123,
+    "percent": 37.96
+  },
+  {
+    "file": "js/slider.js",
+    "before": 570,
+    "after": 382,
+    "saved": 188,
+    "percent": 32.98
+  },
+  {
+    "file": "package.json",
+    "before": 502,
+    "after": 0,
+    "saved": 502,
+    "percent": 100
+  }
+]

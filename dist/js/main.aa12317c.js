@@ -1,0 +1,1 @@
+import{initSkills as i}from"./skills.js";import{initSlider as t}from"./slider.js";import{initModal as o}from"./modal.js";import{initForm as r}from"./form.js";document.addEventListener("DOMContentLoaded",()=>{i(),t(),o(),r()});
